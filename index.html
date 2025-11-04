@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Проста анімація</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+</head>
+<body>
+    <main class="container">
+        <h1>Прості анімації</h1>
+        <p>Нижче — два простих приклади: CSS-пульс і JS-підкидання (горизонтальний бокс).</p>
+
+        <div class="controls">
+            <button id="toggleBtn">Зупинити</button>
+        </div>
+
+        <section class="examples">
+            <div class="example">
+                <h3>CSS: пульс</h3>
+                <div class="pulse-circle" aria-hidden="true"></div>
+            </div>
+
+            <div class="example">
+                <h3>JS: бокс що рухається</h3>
+                <div class="bounce-area">
+                    <div id="bounceBox" class="bounce-box">Рухайся</div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
